@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- This script is used to use the application in my personal devices. -->
+<!-- Run mvn package first: maven-assembly-plugin builds target/build/DocumentConverter.jar (jar-with-dependencies). -->
+<project default="create_run_jar" name="Deploy DocumentConverter">
+    <property name="dir.buildfile" value="."/>
+    <property name="dir.jarfile" value="${user.home}/Tools/bin"/>
+    <target name="create_run_jar">
+        <copy file="${dir.buildfile}/target/build/DocumentConverter.jar" todir="${dir.jarfile}" overwrite="true"/>
+    </target>
+</project>
